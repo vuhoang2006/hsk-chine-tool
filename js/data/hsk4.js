@@ -10,7 +10,7 @@ export const HSK4_DATA = {
       words: [
         { id: "hsk4-1", hanzi: "经验", pinyin: "jīngyàn", meaning: "Kinh nghiệm", example: { hanzi: "他在这个行业有五年工作经验。", pinyin: "Tā zài zhège hángyè yǒu wǔ nián gōngzuò jīngyàn.", vi: "Anh ấy có năm năm kinh nghiệm làm việc trong ngành này." } },
         { id: "hsk4-2", hanzi: "能力", pinyin: "nénglì", meaning: "Năng lực / Khả năng", example: { hanzi: "我们需要提高解决问题的能力。", pinyin: "Wǒmen xūyào tígāo jiějué wèntí de nénglì.", vi: "Chúng ta cần nâng cao năng lực giải quyết vấn đề." } },
-        { id: "hsk4-3", hanzi: "专业", pinyin: "zhuānyè", meaning: "Chuyên ngành / Chuyên nghiệp", example: { hanzi: "他在大学学的是计算机专业。", pinyin: "Tā zài dàxué xué de shì jìsuànjī zhuānyè.", vi: "Anh ấy học chuyên ngành máy tính ở đại học." } },
+        { id: "hsk4-3", hanzi: "专业", pinyin: "zhuānyè", meaning: "Chuyên ngành / Chuyên nghiệp", example: { hanzi: "他在大学学习计算机专业。", pinyin: "Tā zài dàxué xuéxí jìsuànjī zhuānyè.", vi: "Anh ấy học chuyên ngành máy tính ở đại học." } },
         { id: "hsk4-4", hanzi: "负责", pinyin: "fùzé", meaning: "Phụ trách / Có trách nhiệm", example: { hanzi: "小王主要负责市场推广工作。", pinyin: "Xiǎo Wáng zhǔyào fùzé shìchǎng tuīguǎng gōngzuò.", vi: "Tiểu Vương chủ yếu phụ trách công việc tiếp thị." } },
         { id: "hsk4-5", hanzi: "面试", pinyin: "miànshì", meaning: "Phỏng vấn", example: { hanzi: "明天上午我有一个面试。", pinyin: "Míngtiān shàngwǔ wǒ yǒu yí gè miànshì.", vi: "Sáng mai tôi có một buổi phỏng vấn." } },
         { id: "hsk4-6", hanzi: "招聘", pinyin: "zhāopìn", meaning: "Tuyển dụng", example: { hanzi: "这家公司正在招聘翻译。", pinyin: "Zhè jiā gōngsī zhèngzài zhāopìn fānyì.", vi: "Công ty này đang tuyển dụng phiên dịch viên." } },
@@ -179,7 +179,7 @@ export const HSK4_DATA = {
         { id: "hsk4-45", hanzi: "密码", pinyin: "mìmǎ", meaning: "Mật khẩu", example: { hanzi: "请妥善保管好自己的密码。", pinyin: "Qǐng tuǒshàn bǎoguǎn hǎo zìjǐ de mìmǎ.", vi: "Xin hãy bảo quản cẩn thận mật khẩu của bản thân." } },
         { id: "hsk4-46", hanzi: "软件", pinyin: "ruǎnjiàn", meaning: "Phần mềm", example: { hanzi: "这款学习软件非常实用。", pinyin: "Zhè kuǎn xuéxí ruǎnjiàn fēicháng shíyòng.", vi: "Phần mềm học tập này vô cùng thiết thực." } },
         { id: "hsk4-47", hanzi: "方便", pinyin: "fāngbiàn", meaning: "Tiện lợi", example: { hanzi: "手机支付让生活变得更加方便。", pinyin: "Shǒujī zhīfù ràng shēnghuó biànde gèngjiā fāngbiàn.", vi: "Thanh toán qua điện thoại giúp cuộc sống trở nên tiện lợi hơn." } },
-        { id: "hsk4-48", hanzi: "速度", pinyin: "sùdù", meaning: "Tốc độ", example: { hanzi: "这里的网速非常快。", pinyin: "Zhèlǐ de wǎngsù fēicháng kuài.", vi: "Tốc độ mạng ở đây rất nhanh." } },
+        { id: "hsk4-48", hanzi: "速度", pinyin: "sùdù", meaning: "Tốc độ", example: { hanzi: "这里的网络速度非常快。", pinyin: "Zhèlǐ de wǎngluò sùdù fēicháng kuài.", vi: "Tốc độ mạng ở đây rất nhanh." } },
         { id: "hsk4-49", hanzi: "安全", pinyin: "ānquán", meaning: "An toàn", example: { hanzi: "上网时要注意保护个人隐私安全。", pinyin: "Shàngwǎng shí yào zhùyì bǎohù gèrén yǐnsī ānquán.", vi: "Khi lên mạng phải chú ý bảo vệ an toàn thông tin cá nhân." } },
         { id: "hsk4-50", hanzi: "改变", pinyin: "gǎibiàn", meaning: "Thay đổi", example: { hanzi: "人工智能正在改变很多行业。", pinyin: "Réngōng zhìnéng zhèngzài gǎibiàn hěn duō hángyè.", vi: "Trí tuệ nhân tạo đang thay đổi rất nhiều ngành nghề." } }
       ],

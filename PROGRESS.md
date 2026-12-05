@@ -19,13 +19,19 @@ Xây dựng ứng dụng web học tiếng Trung hoàn chỉnh từ **HSK 1 đ�
   - [x] Tạo `js/games.js` và mở rộng `js/storage.js` (`gameBestScores`, `saveGameBestScore()`): tích hợp tab `🎮 Trò chơi` với 3 chế độ (**Điền từ vào câu cho đúng nghĩa**, **Chọn 1 trong 4 đáp án đúng qua câu tiếp theo**, **Ghép cặp Từ – Nghĩa**).
   - [x] Kiểm tra cú pháp toàn bộ JS (`node --check`), kiểm thử toàn diện 400 từ/80 ngữ pháp/games/shadowing và xác minh HTTP `200` trên local static server.
 
+- [x] Giai đoạn 10 — Rà soát & chuẩn hóa câu ví dụ, Pinyin và bài tập HSK 1–4:
+  - [x] Sửa câu ví dụ `hsk1-6` (`学生`) thành `我是大学生。` (`Wǒ shì dàxuéshēng.`) thay cho `我是大学学生。` (`Wǒ shì dàxué xuésheng.`).
+  - [x] Chuẩn hóa `hsk4-3` (`他在大学学习计算机专业。`) và `hsk4-48` (`这里的网络速度非常快。`) để tự nhiên và khớp với bài tập điền từ.
+  - [x] Kiểm tra lại toàn bộ 400 từ, 80 ngữ pháp, 80 câu sắp xếp và 320 câu điền từ bằng `verify.mjs`.
+
 ## 2. Những file vừa được tạo hoặc chỉnh sửa
 - `docs/superpowers/plans/2026-12-05-hsk-expansion-grammar-games.md`: Kế hoạch mở rộng 400 từ, ngữ pháp và trò chơi.
 - `js/data/hsk1.js`, `js/data/hsk2.js`, `js/data/hsk3.js`, `js/data/hsk4.js`: Mở rộng lên 10 bài × 10 từ = 100 từ mỗi cấp độ (400 từ) kèm 80 điểm ngữ pháp.
 - `js/games.js` (mới tạo): Module 3 trò chơi tương tác (`fill_blank`, `speed_choice`, `match_pairs`) kèm `cleanup()`.
 - `js/storage.js`: Thêm `gameBestScores` và `saveGameBestScore()`.
 - `index.html`, `js/app.js`, `styles.css`: Tích hợp tab `📐 Ngữ pháp` và `🎮 Trò chơi` đồng bộ Light/Dark Mode.
-- `PROGRESS.md`: Cập nhật hoàn tất Giai đoạn 9 và kết quả kiểm thử.
+- `js/data/hsk1.js`, `js/data/hsk4.js`: Chuẩn hóa câu ví dụ & Pinyin cho `hsk1-6`, `hsk4-3`, `hsk4-48`.
+- `PROGRESS.md`: Cập nhật tiến độ Giai đoạn 10.
 
 ## 3. Lệnh vừa chạy và lỗi (nếu có)
 - `Get-ChildItem -Path js -Recurse -Filter *.js | ForEach-Object { node --check $_.FullName }` → Thành công (exit code 0, toàn bộ 11 file JS hợp lệ, không lỗi cú pháp).

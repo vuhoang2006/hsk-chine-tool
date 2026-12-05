@@ -13,7 +13,7 @@ export const HSK1_DATA = {
         { id: "hsk1-3", hanzi: "不客气", pinyin: "bú kèqi", meaning: "Đừng khách sáo / Không có gì", example: { hanzi: "不客气，这是我应该做的。", pinyin: "Bú kèqi, zhè shì wǒ yīnggāi zuò de.", vi: "Đừng khách sáo, đây là việc tôi nên làm." } },
         { id: "hsk1-4", hanzi: "再见", pinyin: "zàijiàn", meaning: "Tạm biệt", example: { hanzi: "明天见，再见！", pinyin: "Míngtiān jiàn, zàijiàn!", vi: "Ngày mai gặp lại, tạm biệt!" } },
         { id: "hsk1-5", hanzi: "老师", pinyin: "lǎoshī", meaning: "Giáo viên / Thầy cô", example: { hanzi: "王老师，您好！", pinyin: "Wáng lǎoshī, nín hǎo!", vi: "Chào thầy/cô Vương ạ!" } },
-        { id: "hsk1-6", hanzi: "学生", pinyin: "xuésheng", meaning: "Học sinh / Sinh viên", example: { hanzi: "我是大学学生。", pinyin: "Wǒ shì dàxué xuésheng.", vi: "Tôi là sinh viên đại học." } },
+        { id: "hsk1-6", hanzi: "学生", pinyin: "xuésheng", meaning: "Học sinh / Sinh viên", example: { hanzi: "我是大学生。", pinyin: "Wǒ shì dàxuéshēng.", vi: "Tôi là sinh viên đại học." } },
         { id: "hsk1-7", hanzi: "我", pinyin: "wǒ", meaning: "Tôi / Mình", example: { hanzi: "我叫大卫。", pinyin: "Wǒ jiào Dàwèi.", vi: "Tôi tên là David." } },
         { id: "hsk1-8", hanzi: "你", pinyin: "nǐ", meaning: "Bạn / Cậu", example: { hanzi: "你叫什么名字？", pinyin: "Nǐ jiào shénme míngzi?", vi: "Bạn tên là gì?" } },
         { id: "hsk1-9", hanzi: "他", pinyin: "tā", meaning: "Anh ấy / Ông ấy", example: { hanzi: "他是我的好朋友。", pinyin: "Tā shì wǒ de hǎo péngyou.", vi: "Anh ấy là bạn thân của tôi." } },
