@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Học Tiếng Trung HSK 1 - 4</title>
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <div class="brand">
+        <span class="brand-hanzi" aria-hidden="true">汉语</span>
+        <div>
+          <h1>Học Tiếng Trung HSK 1–4</h1>
+          <p class="subtitle">400 từ HSK 1–4 · Ngữ pháp · Flashcard · Trắc nghiệm · Trò chơi · Shadowing</p>
+        </div>
+      </div>
+
+      <div class="topbar-actions">
+        <div class="global-stats" id="globalStats" aria-live="polite">
+          <span class="stat-pill">Đã thuộc: <strong id="totalMasteredCount">0</strong>/<span id="totalVocabCount">0</span></span>
+          <span class="stat-pill">Hoàn thành: <strong id="totalLessonsPassed">0</strong> bài</span>
+        </div>
+        <button id="themeToggle" class="icon-btn" type="button" aria-label="Chuyển giao diện sáng/tối" title="Chuyển Dark Mode">
+          <span id="themeIcon">🌙</span>
+        </button>
+        <button id="resetProgressBtn" class="ghost-btn" type="button" title="Đặt lại toàn bộ tiến độ">
+          Đặt lại
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container app-shell">
+    <!-- Thanh chọn cấp độ HSK 1-4 -->
+    <nav class="level-tabs" id="levelTabs" aria-label="Chọn cấp độ HSK"></nav>
+
+    <div class="workspace">
+      <!-- Danh sách bài học theo cấp độ -->
+      <aside class="sidebar" aria-label="Danh sách bài học">
+        <div class="sidebar-header">
+          <h2 id="levelHeading">HSK 1</h2>
+          <p id="levelDescription" class="muted"></p>
+          <div class="level-progress-wrap">
+            <div class="progress-bar">
+              <div class="progress-fill" id="levelProgressBar" style="width: 0%"></div>
+            </div>
+            <span class="progress-label" id="levelProgressText">0%</span>
+          </div>
+        </div>
+        <ul class="lesson-list" id="lessonList"></ul>
+      </aside>
+
+      <!-- Khu vực học tập chính -->
+      <section class="study-area" aria-live="polite">
+        <div class="lesson-banner">
+          <div>
+            <span class="lesson-badge" id="lessonBadge">HSK 1 · Bài 1</span>
+            <h2 id="lessonTitle">Đang tải...</h2>
+            <p id="lessonSubtitle" class="muted"></p>
+          </div>
+          <div class="lesson-meta">
+            <span class="score-chip" id="lessonScoreChip">Điểm cao nhất: Chưa có</span>
+            <span class="speech-status" id="speechStatus"></span>
+          </div>
+        </div>
+
+        <!-- 6 chế độ học -->
+        <div class="mode-tabs" role="tablist" aria-label="Chế độ học tập">
+          <button class="mode-tab active" data-mode="vocab" role="tab" aria-selected="true" type="button">
+            📖 Từ vựng
+          </button>
+          <button class="mode-tab" data-mode="grammar" role="tab" aria-selected="false" type="button">
+            📐 Ngữ pháp
+          </button>
+          <button class="mode-tab" data-mode="flashcard" role="tab" aria-selected="false" type="button">
+            🃏 Flashcard
+          </button>
+          <button class="mode-tab" data-mode="quiz" role="tab" aria-selected="false" type="button">
+            ✍️ Trắc nghiệm
+          </button>
+          <button class="mode-tab" data-mode="games" role="tab" aria-selected="false" type="button">
+            🎮 Trò chơi
+          </button>
+          <button class="mode-tab" data-mode="shadowing" role="tab" aria-selected="false" type="button">
+            🗣️ Shadowing
+          </button>
+        </div>
+
+        <!-- Panel 1: Danh sách từ vựng -->
+        <div id="vocabPanel" class="mode-panel active">
+          <div class="panel-toolbar">
+            <input
+              type="search"
+              id="vocabSearch"
+              class="search-input"
+              placeholder="Tìm chữ Hán, Pinyin hoặc nghĩa tiếng Việt..."
+              aria-label="Tìm kiếm từ vựng"
+            />
+            <span class="muted" id="vocabCountLabel">0 từ</span>
+          </div>
+          <div class="vocab-grid" id="vocabGrid"></div>
+        </div>
+
+        <!-- Panel 2: Ngữ pháp -->
+        <div id="grammarPanel" class="mode-panel" hidden>
+          <div class="panel-toolbar">
+            <h3 class="panel-heading">Ngữ pháp trọng tâm của bài</h3>
+            <span class="muted" id="grammarCountLabel">0 điểm ngữ pháp</span>
+          </div>
+          <div class="grammar-grid" id="grammarGrid"></div>
+        </div>
+
+        <!-- Panel 3: Flashcard -->
+        <div id="flashcardPanel" class="mode-panel" hidden>
+          <div class="flashcard-toolbar">
+            <span id="flashcardCounter" class="muted">Thẻ 1 / 1</span>
+            <div class="flashcard-toolbar-actions">
+              <button id="shuffleCardsBtn" class="ghost-btn" type="button">🔀 Xáo trộn</button>
+              <button id="onlyUnmasteredBtn" class="ghost-btn" type="button">Chỉ thẻ chưa thuộc</button>
+            </div>
+          </div>
+
+          <div class="flashcard-stage">
+            <div class="flashcard" id="flashcard" tabindex="0" role="button" aria-label="Nhấn để lật thẻ Flashcard">
+              <div class="flashcard-face flashcard-front">
+                <span class="card-hint">Nhấn thẻ hoặc phím Space để lật</span>
+                <div class="card-hanzi" id="cardHanzi">你好</div>
+                <div class="card-audio-row">
+                  <button id="cardSpeakNormal" class="audio-btn" type="button">🔊 Đọc chuẩn</button>
+                  <button id="cardSpeakSlow" class="audio-btn slow" type="button">🐢 Đọc chậm</button>
+                </div>
+              </div>
+              <div class="flashcard-face flashcard-back">
+                <div class="card-hanzi-small" id="cardHanziBack">你好</div>
+                <div class="card-pinyin" id="cardPinyin">nǐ hǎo</div>
+                <div class="card-meaning" id="cardMeaning">Xin chào</div>
+                <div class="card-example" id="cardExample"></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="flashcard-controls">
+            <button id="prevCardBtn" class="secondary-btn" type="button">← Thẻ trước</button>
+            <button id="toggleMasteredCardBtn" class="primary-btn" type="button">✓ Đánh dấu đã thuộc</button>
+            <button id="nextCardBtn" class="secondary-btn" type="button">Thẻ sau →</button>
+          </div>
+        </div>
+
+        <!-- Panel 3: Trắc nghiệm -->
+        <div id="quizPanel" class="mode-panel" hidden>
+          <div id="quizContainer" class="quiz-box"></div>
+        </div>
+
+        <!-- Panel 5: Trò chơi -->
+        <div id="gamesPanel" class="mode-panel" hidden>
+          <div id="gamesContainer" class="games-box"></div>
+        </div>
+
+        <!-- Panel 6: Shadowing (Luyện nói nhại) -->
+        <div id="shadowingPanel" class="mode-panel" hidden>
+          <div id="shadowingContainer" class="shadowing-box"></div>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="footer container">
+    <p>Ứng dụng học tiếng Trung HSK 1–4 · Dữ liệu lưu tự động trên trình duyệt (LocalStorage).</p>
+  </footer>
+
+  <script type="module" src="./js/app.js"></script>
+</body>
+</html>

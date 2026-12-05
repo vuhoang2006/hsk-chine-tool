@@ -1,0 +1,5 @@
+Luôn duy trì và cập nhật file PROGRESS.md sau mỗi bước hoàn thành.
+File PROGRESS.md phải ghi rõ:
+1. Danh sách các việc cần làm ([x] đã xong, [ ] đang làm/chưa làm).
+2. Những file nào vừa được tạo hoặc chỉnh sửa.
+3. Lệnh nào vừa chạy và lỗi (nếu có) để phiên sau đọc là làm tiếp được ngay.
